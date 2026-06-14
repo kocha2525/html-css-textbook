@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML / CSS まとめサイト</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <button id="toggleSidebar" class="toggle-btn">☰</button>
+    <button id="themeToggle" class="theme-btn">🌙</button>
+    <button id="backToTop" class="back-to-top">▲</button>
+    <button id="backToSearch" class="back-search">検索欄に戻る</button>
+
+    <div id="sidebar" class="sidebar">
+        <h2 class="sidebar-title">メニュー</h2>
+        <nav id="toc"></nav>
+    </div>
+
+    <main>
+        <h1>HTML / CSS まとめサイト</h1>
+
+        <input type="text" id="searchInput" placeholder="キーワード検索...">
+        <div id="searchResults"></div>
+
+        <div id="content"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
